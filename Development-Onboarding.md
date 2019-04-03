@@ -26,8 +26,8 @@ These steps are our development workflow. You should do this every time you want
 
 <table>
   <tr>
-    <td>command</td>
-    <td>description</td>
+    <td>**command**</td>
+    <td>**description**</td>
   </tr>
   <tr>
     <td>git pull origin master
@@ -106,7 +106,7 @@ ls
     <td>Open index.html in your preferred text editor
 
 </td>
-    <td>This source is the exact same as if you were to view the raw page source of ieee.berkeley.edu (in chrome: "view-source:https://ieee.berkeley.edu//")
+    <td>This source is the exact same as if you were to view the raw page source of ieee.berkeley.edu (in chrome, type "view-source:https://ieee.berkeley.edu//" into the search bar)
 
 Line 29: <script src="../src/index.js"></script> tells us to look somewhere else
 
@@ -169,30 +169,4 @@ Do the following on your own branch (refer to the previous development workflow 
 
 **Solutions:**
 
-1. Edit/add an officer image or links (https://ieee.berkeley.edu/about/leadership)
-
-    1. **Solution: **
-
-    2. Add to the Json file at [react-ieee/client/src/views/about/OfficerList.json](https://github.com/IEEEBerkeley/react-ieee/blob/master/client/src/views/about/OfficerList.json)
-
-    3. If uploading a new icon, add the icon via fontello at [react-ieee/client/src/assets/fonts/fontello](https://github.com/IEEEBerkeley/react-ieee/tree/master/client/src/assets/fonts/fontello)
-
-2. Edit the homepage text (https://ieee.berkeley.edu/)
-
-    4. **Solution:**
-
-    5. Edit html in [react-ieee/client/src/views/Home.js](https://github.com/IEEEBerkeley/react-ieee/blob/master/client/src/views/Home.js)
-
-3. Add an image to the banner (https://ieee.berkeley.edu/)
-
-    6. **Solution:**
-
-    7. Edit [react-ieee/client/src/views/slides.js](https://github.com/IEEEBerkeley/react-ieee/blob/master/client/src/views/slides.js), which contains the slick carousel. Images are in [react-ieee/client/src/assets/](https://github.com/IEEEBerkeley/react-ieee/tree/master/client/src/assets)
-
-    8. They are added to the home page in [react-ieee/client/src/views/Home.js](https://github.com/IEEEBerkeley/react-ieee/blob/master/client/src/views/Home.js)
-
-4. Add another sponsor to the sponsor page (https://ieee.berkeley.edu/industry/sponsors)
-
-    9. **Solution:**
-
-    10. The sponsor information is in [react-ieee/tree/master/client/src/views/industry/](https://github.com/IEEEBerkeley/react-ieee/tree/master/client/src/views/industry)
+Solutions are in the solutions page.
