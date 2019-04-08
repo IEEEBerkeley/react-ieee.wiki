@@ -2,7 +2,7 @@
 
 1. Edit/add an officer image or links (https://ieee.berkeley.edu/about/leadership)
 
-    - **Solution: **
+    - **Solution:**
 
     - Add to the Json file at [react-ieee/client/src/views/about/OfficerList.json](https://github.com/IEEEBerkeley/react-ieee/blob/master/client/src/views/about/OfficerList.json)
 
