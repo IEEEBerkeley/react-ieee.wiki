@@ -50,7 +50,7 @@ These steps are our development workflow. You should do this every time you want
   <tr>
     <td>git commit 
 </td>
-    <td>Commit all your changes. Make sure everything still works. Take screenshots where needed.
+    <td>Commit your changes periodically so you don't lose any progress. Make sure everything still works. Take screenshots where needed.
 </td>
   </tr>
   <tr>
@@ -60,10 +60,15 @@ These steps are our development workflow. You should do this every time you want
 </td>
   </tr>
   <tr>
+    <td>git rebase -i origin/master
+</td>
+    <td>If needed, use this command to reword or combine your commits. If you use this step, you need to force push (`git push -f`) after successfully rebasing. 
+</td>
+  </tr>
+  <tr>
     <td>Create a pull request.
 </td>
-    <td>Make sure to write a descriptive title, description, and include screenshots where needed.
-Do not merge your own pull request.</td>
+    <td>Make sure to write a descriptive title, description, and include screenshots where needed. Please read the PR Formatting guidelines. Do not merge your own pull request.</td>
   </tr>
   <tr>
     <td>Delete your branch after the pull request has been merged.
