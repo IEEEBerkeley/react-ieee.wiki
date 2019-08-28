@@ -68,7 +68,7 @@ These steps are our development workflow. You should do this every time you want
   <tr>
     <td>Create a pull request.
 </td>
-    <td>Make sure to write a descriptive title, description, and include screenshots where needed. Please read the PR Formatting guidelines. Do not merge your own pull request.</td>
+    <td>Make sure to write a descriptive title, description, and include screenshots where needed. Please read the PR Formatting Guidelines on the Issue and Pull Request Formatting Page. Do not merge your own pull request.</td>
   </tr>
   <tr>
     <td>Delete your branch after the pull request has been merged.
