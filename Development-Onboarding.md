@@ -76,12 +76,7 @@ These steps are our development workflow. You should do this every time you want
     <td></td>
   </tr>
 </table>
-## Common Issues and Bugs
-<ul>
-  <li>Issues with Node.js</li>
-  <li> </li>
-</ul>
-
+\
 ## Explore
 
 In this section, we explore some parts the repository together. You should be on your own branch here, just in case something gets changed here. 
