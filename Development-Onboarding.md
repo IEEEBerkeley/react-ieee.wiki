@@ -76,7 +76,11 @@ These steps are our development workflow. You should do this every time you want
     <td></td>
   </tr>
 </table>
-
+## Common Issues/Bugs
+<ul>
+  <li>Issues with Node.js</li>
+  <li> </li>
+</ul>
 
 ## Explore
 
